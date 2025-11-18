@@ -1,0 +1,327 @@
+{
+    "generated_at": "2025-11-18T18:30:00+02:00",
+    "recipes": [
+        {
+            "recipeName": "SMaSH Pilsner",
+            "style": "Pilsner (SMaSH)",
+            "batchVolume_l": 20,
+            "brewhouseEfficiency_percent": 75,
+            "ingredients": {
+                "grains": [
+                    {
+                        "name": "Pilsner 2RS (Castle Malting)",
+                        "amount_kg": 5
+                    }
+                ],
+                "hops": [
+                    {
+                        "name": "Cascade",
+                        "amount_g": 50,
+                        "boilTime_min": 30
+                    }
+                ],
+                "yeast": {
+                    "name": "SafLager S‑23",
+                    "type": "Lager"
+                }
+            },
+            "mashSchedule": [
+                {
+                    "step": "Mash In",
+                    "temperature_c": 60,
+                    "time_min": null
+                },
+                {
+                    "step": "Saccharification",
+                    "temperature_c": 66,
+                    "time_min": 60
+                },
+                {
+                    "step": "Mash Out",
+                    "temperature_c": 76,
+                    "time_min": 10
+                }
+            ],
+            "sparge": {
+                "volume_l": 10
+            },
+            "boil": {
+                "time_min": 60
+            },
+            "fermentation": {
+                "primary": {
+                    "temperature_c": 12,
+                    "time_days": 14
+                },
+                "lagering": {
+                    "temperature_c": 2,
+                    "time_days": 60
+                }
+            },
+            "beerParameters": {
+                "OG": 1.058,
+                "FG": 1.010,
+                "ABV_percent": 6.3,
+                "SRM": 3.9,
+                "IBU": 35,
+                "BU_GU": 0.61
+            }
+        },
+        {
+            "recipeName": "American Pilsner (BeerSmith)",
+            "style": "American Pilsner",
+            "batchSize_gal": 5.00,
+            "boilTime_min": 60,
+            "ingredients": {
+                "grains": [
+                    {
+                        "name": "Pale Malt (2‑Row) US",
+                        "amount_lb": 8.00
+                    },
+                    {
+                        "name": "Flaked Corn",
+                        "amount_lb": 1.50
+                    },
+                    {
+                        "name": "Aromatic Malt (Dingemans)",
+                        "amount_lb": 0.50
+                    }
+                ],
+                "hops": [
+                    {
+                        "name": "Strisslespalt",
+                        "amount_oz": 1.50,
+                        "boilTime_min": 60
+                    },
+                    {
+                        "name": "Saaz",
+                        "amount_oz": 0.50,
+                        "boilTime_min": 60
+                    },
+                    {
+                        "name": "Saaz",
+                        "amount_oz": 0.50,
+                        "boilTime_min": 20
+                    },
+                    {
+                        "name": "Saaz",
+                        "amount_oz": 0.50,
+                        "boilTime_min": 10
+                    }
+                ],
+                "yeast": {
+                    "name": "American Lager / Two Stage (BeerSmith)",
+                    "type": "Lager"
+                }
+            },
+            "mashProfile": "Single Infusion",
+            "estimated": {
+                "OG": 1.052,
+                "FG": 1.013,
+                "IBU": 33.0,
+                "color_SRM": 4.4,
+                "ABV_percent": 5.3
+            },
+            "source": "BeerSmith Cloud"
+        },
+        {
+            "recipeName": "Classic American Pilsner (BYO)",
+            "style": "American Pilsner",
+            "batchSize_gal": 5.00,
+            "OG": 1.060,
+            "FG": 1.014,
+            "IBU": 35,
+            "SRM": 4,
+            "ABV_percent": 6.0,
+            "ingredients": {
+                "grains": [
+                    {
+                        "name": "Great Western domestic two‑row malt",
+                        "amount_lb": 4.4
+                    },
+                    {
+                        "name": "Best Malz continental Pilsner malt",
+                        "amount_lb": 4.4
+                    },
+                    {
+                        "name": "Flaked corn",
+                        "amount_lb": 3.3
+                    }
+                ],
+                "hops": [
+                    {
+                        "name": "Czech Saaz",
+                        "amount_oz": 1.87,
+                        "alpha_percent": 3.5,
+                        "boilTime_min": 60
+                    },
+                    {
+                        "name": "Czech Saaz",
+                        "amount_oz": 1.00,
+                        "alpha_percent": 3.5,
+                        "boilTime_min": 15
+                    },
+                    {
+                        "name": "Czech Saaz",
+                        "amount_oz": 1.00,
+                        "alpha_percent": 3.5,
+                        "boilTime_min": 0
+                    }
+                ],
+                "yeast": {
+                    "name": "White Labs WLP800 or Wyeast 2001 or other Pilsner lager",
+                    "type": "Lager"
+                }
+            },
+            "mash": {
+                "temperature_F": 149,
+                "step": "single infusion"
+            },
+            "boil": {
+                "time_min": 90
+            },
+            "source": "Brew Your Own :contentReference[oaicite:0]{index=0}"
+        },
+        {
+            "recipeName": "American Pale Ale (Jamil Zainasheff / BYO)",
+            "style": "American Pale Ale",
+            "batchSize_gal": 5.00,
+            "OG": 1.056,
+            "FG": 1.013,
+            "IBU": 40,
+            "SRM": 6,
+            "ABV_percent": 5.7,
+            "ingredients": {
+                "grains": [
+                    {
+                        "name": "Great Western North American pale malt",
+                        "amount_lb": 10.2
+                    },
+                    {
+                        "name": "Munich malt",
+                        "amount_oz": 10.6
+                    },
+                    {
+                        "name": "Victory malt",
+                        "amount_oz": 10.6
+                    },
+                    {
+                        "name": "Wheat malt",
+                        "amount_oz": 7.1
+                    }
+                ],
+                "hops": [
+                    {
+                        "name": "Horizon",
+                        "AAU": 6.89,
+                        "amount_oz": 0.53,
+                        "alpha_percent": 13,
+                        "boilTime_min": 60
+                    },
+                    {
+                        "name": "Centennial",
+                        "AAU": 4.5,
+                        "amount_oz": 0.50,
+                        "alpha_percent": 9,
+                        "boilTime_min": 10
+                    },
+                    {
+                        "name": "Cascade",
+                        "AAU": 3.0,
+                        "amount_oz": 0.50,
+                        "alpha_percent": 6,
+                        "boilTime_min": 10
+                    },
+                    {
+                        "name": "Centennial",
+                        "AAU": 4.5,
+                        "amount_oz": 0.50,
+                        "alpha_percent": 9,
+                        "boilTime_min": 0
+                    },
+                    {
+                        "name": "Cascade",
+                        "AAU": 3.0,
+                        "amount_oz": 0.50,
+                        "alpha_percent": 6,
+                        "boilTime_min": 0
+                    }
+                ],
+                "yeast": {
+                    "name": "SafAle US-05 or WLP001 or Wyeast 1056",
+                    "type": "Ale"
+                }
+            },
+            "mash": {
+                "step": "single infusion",
+                "temperature_F": 152,
+                "ratio_qt_per_lb": 1.5
+            },
+            "source": "BYO – American Pale Ale :contentReference[oaicite:1]{index=1}"
+        },
+        {
+            "recipeName": "Fifth Recipe (Hybrid-style APA)",
+            "style": "American Pale / IPA Hybrid",
+            "batchSize_gal": 5.00,
+            "brewhouseEfficiency_percent": 75,
+            "ingredients": {
+                "grains": [
+                    {
+                        "name": "Pale 2‑Row Malt",
+                        "amount_lb": 9.0
+                    },
+                    {
+                        "name": "Caramel Vienne 20L",
+                        "amount_lb": 0.50
+                    },
+                    {
+                        "name": "Acidulated Malt",
+                        "amount_oz": 6.0
+                    }
+                ],
+                "hops": [
+                    {
+                        "name": "Simcoe",
+                        "amount_oz": 0.50,
+                        "alpha_percent": 11.9,
+                        "boilTime_min": 60
+                    },
+                    {
+                        "name": "Perle",
+                        "amount_oz": 1.00,
+                        "alpha_percent": 9.3,
+                        "boilTime_min": 15
+                    },
+                    {
+                        "name": "Cascade",
+                        "amount_oz": 2.00,
+                        "alpha_percent": 4.4,
+                        "boilTime_min": 1
+                    }
+                ],
+                "yeast": {
+                    "name": "Safale US-05",
+                    "type": "Ale"
+                }
+            },
+            "mash": {
+                "step": "infusion",
+                "temperature_F": 151,
+                "time_min": 75
+            },
+            "sparge": {
+                "temperature_F": 170
+            },
+            "boil": {
+                "time_min": 60
+            },
+            "estimated": {
+                "OG": 1.055,
+                "FG": 1.010,
+                "ABV_percent": 6.0,
+                "IBU": 41.4
+            },
+            "source": "Brewer’s Friend – American IPA by Bitterland :contentReference[oaicite:2]{index=2}"
+        }
+    ]
+}

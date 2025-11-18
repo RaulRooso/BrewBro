@@ -1,0 +1,305 @@
+{
+    "generated_at": "2025-11-18T17:20:00+02:00",
+    "yeasts": [
+        {
+            "name": "SafLager S-23",
+            "manufacturer": "Fermentis (Lesaffre)",
+            "strain": "Saccharomyces pastorianus",
+            "usage": {
+                "purpose": "Fruity / estery lagers",
+                "recommended_styles": [
+                    "Pilsner",
+                    "Helles",
+                    "Export Lager"
+                ]
+            },
+            "fermentation": {
+                "pitching_rate_g_per_hl": {
+                    "min": 80,
+                    "max": 120
+                },
+                "temperature_C": {
+                    "min": 9,
+                    "max": 22,
+                    "ideal_min": 12,
+                    "ideal_max": 18
+                },
+                "apparent_attenuation_percent": {
+                    "min": 80,
+                    "max": 84
+                },
+                "alcohol_tolerance_ABV_percent": {
+                    "min": null,
+                    "max": 11
+                }
+            },
+            "metabolic_profile": {
+                "total_esters_ppm": 37,
+                "total_superior_alcohols_ppm": 177,
+                "residual_sugar_g_per_l": 8
+            },
+            "cell_count_cfu_per_g": "> 6.0 × 10⁹",
+            "purity": "> 99.9%",
+            "flocculation": "High",
+            "sedimentation": "Fast",
+            "storage": {
+                "shelf_life_months": 36,
+                "storage_temp_short_term_C": {
+                    "max": 24
+                },
+                "storage_temp_long_term_C": {
+                    "max": 15
+                },
+                "opened_packet_use_within_days": 7
+            },
+            "rehydration": {
+                "direct_pitch": true,
+                "rehydrate_in_water_or_wort_volume_ratio": 10,
+                "rehydration_temp_C": {
+                    "min": 15,
+                    "max": 25
+                },
+                "rehydration_rest_minutes": {
+                    "min": 15,
+                    "max": 30
+                },
+                "post_rehydrate_stir_minutes": 30
+            },
+            "notes": "Produces fruity esters; gives a good palate length in lagers.",
+            "sources": [
+                {
+                    "title": "SafLager S-23 product page",
+                    "link": "https://fermentis.com/en/product/saflager-s-23/",
+                    "type": "web"
+                },
+                {
+                    "title": "SafLager S-23 technical data sheet",
+                    "link": "https://rahrbsg.com/Resources/Product_Sheets/Fermentis/SPEC%20Fermentis%20SafLager%20S-23%20030118.pdf",
+                    "type": "PDF"
+                }
+            ]
+        },
+        {
+            "name": "SafAle US-05",
+            "manufacturer": "Fermentis (Lesaffre)",
+            "strain": "Saccharomyces cerevisiae",
+            "usage": {
+                "purpose": "Neutral, clean American ales",
+                "recommended_styles": [
+                    "American Pale Ale",
+                    "IPA",
+                    "Blonde Ale"
+                ]
+            },
+            "fermentation": {
+                "pitching_rate_g_per_hl": {
+                    "min": 50,
+                    "max": 80
+                },
+                "temperature_C": {
+                    "min": 18,
+                    "max": 28
+                },
+                "apparent_attenuation_percent": 81,
+                "alcohol_tolerance_ABV_percent": {
+                    "min": null,
+                    "max": null
+                }
+            },
+            "metabolic_profile": {
+                "total_esters_ppm": 40,
+                "total_superior_alcohols_ppm": 269,
+                "residual_sugar_g_per_l": 11
+            },
+            "cell_count_cfu_per_g": "> 1.0 × 10¹⁰",
+            "purity": "> 99.9%",
+            "storage": {
+                "shelf_life_months": 36,
+                "storage_temp_short_term_C": {
+                    "max": 24
+                },
+                "storage_temp_long_term_C": {
+                    "max": 15
+                },
+                "opened_packet_use_within_days": 7
+            },
+            "notes": "Very clean, well-balanced profile; good for a wide range of ale styles.",
+            "sources": [
+                {
+                    "title": "SafAle US-05 product page",
+                    "link": "https://fermentis.com/en/product/safale-us-05/",
+                    "type": "web"
+                },
+                {
+                    "title": "US-05 technical data sheet",
+                    "link": "https://bsgcraft.com/Resources/Product_Sheets/Fermentis/SPEC%20Fermentis%20SafAle%20US-05%20030118.pdf",
+                    "type": "PDF"
+                }
+            ]
+        },
+        {
+            "name": "SafAle S-04",
+            "manufacturer": "Fermentis (Lesaffre)",
+            "strain": "Saccharomyces cerevisiae",
+            "usage": {
+                "purpose": "English / American ales with fruity and floral character",
+                "recommended_styles": [
+                    "English Bitter",
+                    "Porter",
+                    "Stout",
+                    "Cask ales"
+                ]
+            },
+            "fermentation": {
+                "pitching_rate_g_per_hl": {
+                    "min": 50,
+                    "max": 80
+                },
+                "temperature_C": {
+                    "min": 18,
+                    "max": 26
+                },
+                "apparent_attenuation_percent": {
+                    "min": 74,
+                    "max": 82
+                },
+                "alcohol_tolerance_ABV_percent": {
+                    "min": null,
+                    "max": 9.8
+                }
+            },
+            "cell_count_cfu_per_g": "> 1.0 × 10¹⁰",
+            "purity": "> 99.9%",
+            "flocculation": "High",
+            "storage": {
+                "shelf_life_months": 36,
+                "storage_temp_short_term_C": {
+                    "max": 24
+                },
+                "storage_temp_long_term_C": {
+                    "max": 15
+                },
+                "opened_packet_use_within_days": 7
+            },
+            "notes": "Balanced fruity and floral esters, good clarity due to high flocculation.",
+            "sources": [
+                {
+                    "title": "SafAle S-04 product page",
+                    "link": "https://fermentis.com/en/product/safale-s-04/",
+                    "type": "web"
+                },
+                {
+                    "title": "Polsinelli S-04 spec sheet",
+                    "link": "https://www.polsinelli.it/en/dry-yeast-fermentis-safale-s-04-500-g-P2075.htm",
+                    "type": "web"
+                }
+            ]
+        },
+        {
+            "name": "SafAle K-97",
+            "manufacturer": "Fermentis (Lesaffre)",
+            "strain": "Saccharomyces cerevisiae",
+            "usage": {
+                "purpose": "Delicate and hopped ales",
+                "recommended_styles": [
+                    "Kölsch",
+                    "Session ales",
+                    "Belgian Wits"
+                ]
+            },
+            "fermentation": {
+                "pitching_rate_g_per_hl": {
+                    "min": 50,
+                    "max": 80
+                },
+                "temperature_C": {
+                    "min": 18,
+                    "max": 26
+                },
+                "apparent_attenuation_percent": 81,
+                "alcohol_tolerance_ABV_percent": {
+                    "min": null,
+                    "max": null
+                }
+            },
+            "cell_count_cfu_per_g": "> 1.0 × 10¹⁰",
+            "purity": "> 99.9%",
+            "storage": {
+                "shelf_life_months": 36,
+                "storage_temp_short_term_C": {
+                    "max": 24
+                },
+                "storage_temp_long_term_C": {
+                    "max": 15
+                },
+                "opened_packet_use_within_days": 7
+            },
+            "notes": "Subtle, balanced fermentation character; forms a large firm head.",
+            "sources": [
+                {
+                    "title": "SafAle K-97 product page",
+                    "link": "https://fermentis.com/en/product/safale-k-97/",
+                    "type": "web"
+                },
+                {
+                    "title": "K-97 spec sheet (PDF from Maltbazaren)",
+                    "link": "https://www.maltbazaren.dk/images/SFA_K97.pdf",
+                    "type": "PDF"
+                }
+            ]
+        },
+        {
+            "name": "SafAle WB-06",
+            "manufacturer": "Fermentis (Lesaffre)",
+            "strain": "Saccharomyces cerevisiae var. diastaticus",
+            "usage": {
+                "purpose": "Wheat-based beers",
+                "recommended_styles": [
+                    "Weizen",
+                    "Wit",
+                    "Belgian Wheat"
+                ]
+            },
+            "fermentation": {
+                "pitching_rate_g_per_hl": {
+                    "min": 50,
+                    "max": 80
+                },
+                "temperature_C": {
+                    "min": 18,
+                    "max": 26
+                }
+            },
+            "metabolic_profile": {
+                "residual_sugar_g_per_l": 0,
+                "apparent_attenuation_percent": 86
+            },
+            "cell_count_cfu_per_g": "> 1.0 × 10¹⁰",
+            "purity": "> 99.9%",
+            "flocculation": "Low",
+            "storage": {
+                "shelf_life_months": 36,
+                "storage_temp_short_term_C": {
+                    "max": 24
+                },
+                "storage_temp_long_term_C": {
+                    "max": 15
+                },
+                "opened_packet_use_within_days": 7
+            },
+            "notes": "Produces phenolic notes typical of wheat beers; high attenuation.",
+            "sources": [
+                {
+                    "title": "SafAle WB-06 product page",
+                    "link": "https://fermentis.com/en/product/safale-wb-06/",
+                    "type": "web"
+                },
+                {
+                    "title": "WB-06 spec from Rahr BSG",
+                    "link": "https://rahrbsg.com/fermentis-safale-wb-06-500-g/",
+                    "type": "web"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,376 @@
+{
+  "generated_at": "2025-11-18T15:56:52+00:00",
+  "hops": [
+    {
+      "name": "Cascade",
+      "designation": "Cascade (US)",
+      "origin": {
+        "country": "USA",
+        "breeding_notes": "Open-pollinated of a Fuggle-type seedling, itself derived from crosses with the Russian hop Serebrianka",
+        "released_year": 1972
+      },
+      "usage": {
+        "purpose": "Aroma / Dual-purpose (bittering & aroma)",
+        "typical_styles": [
+          "American Pale Ale",
+          "IPA",
+          "Amber Ale",
+          "Pilsner (as aroma component)",
+          "Dry-hopped beers"
+        ],
+        "flavour_profile": [
+          "citrus (grapefruit)",
+          "floral",
+          "spicy",
+          "stone fruit"
+        ]
+      },
+      "chemical_specifications": {
+        "alpha_acids_percent_range": {
+          "min": 4.5,
+          "max": 9.0,
+          "notes": "supplier/crop year dependent"
+        },
+        "beta_acids_percent_range": {
+          "min": 4.5,
+          "max": 7.5
+        },
+        "cohumulone_percent_of_alpha": {
+          "min": 31,
+          "max": 40
+        },
+        "total_oil_ml_per_100g_range": {
+          "min": 0.7,
+          "max": 1.5
+        },
+        "oil_composition_percent_of_total_oil": {
+          "myrcene_percent_range": {
+            "min": 45,
+            "max": 60
+          },
+          "humulene_percent_range": {
+            "min": 8,
+            "max": 16
+          },
+          "farnesene_percent_range": {
+            "min": 4,
+            "max": 8
+          },
+          "caryophyllene_percent_range": {
+            "min": 4,
+            "max": 9
+          },
+          "linalool_percent_range": {
+            "min": 0.3,
+            "max": 0.6
+          }
+        }
+      },
+      "agronomic": {
+        "main_growing_country": "USA",
+        "yield_kg_per_ha_estimate": {
+          "min": 1600,
+          "max": 2200
+        },
+        "maturity": "Medium-early",
+        "disease_resistance": {
+          "downy_mildew": "tolerant",
+          "powdery_mildew": "tolerant"
+        }
+      },
+      "physical": {
+        "cone_size": "medium",
+        "cone_density": "compact",
+        "kernel_lupulin_intensity": "moderate"
+      },
+      "notes_and_substitutions": {
+        "sensory_notes": "Distinctive floral, grapefruit-like citrus character; medium intensity",
+        "possible_substitutions": [
+          "Centennial",
+          "Ahtanum",
+          "Amarillo"
+        ]
+      },
+      "sources": [
+        {
+          "title": "John I. Haas Cascade mini-spec sheet (PDF)",
+          "ref": "citeturn0search0"
+        },
+        {
+          "title": "Hopsteiner Cascade datasheet",
+          "ref": "citeturn0search4"
+        },
+        {
+          "title": "Additional Cascade CoA / certificates",
+          "ref": "citeturn0search16"
+        },
+        {
+          "title": "John I. Haas Cascade datasheet (older)",
+          "ref": "citeturn0search8"
+        }
+      ]
+    },
+    {
+      "name": "Centennial",
+      "designation": "Centennial (US)",
+      "origin": {
+        "country": "USA",
+        "breeding_notes": "Released from USDA/Washington State University program; complex pedigree (Brewers Gold major component)",
+        "released_year": 1990
+      },
+      "usage": {
+        "purpose": "Dual-purpose (bittering & aroma)",
+        "typical_styles": [
+          "American Pale Ale",
+          "IPA",
+          "Amber Ale",
+          "Imperial IPA"
+        ],
+        "flavour_profile": [
+          "citrus (lemon)",
+          "resinous",
+          "floral",
+          "spicy"
+        ]
+      },
+      "chemical_specifications": {
+        "alpha_acids_percent_range": {
+          "min": 8.5,
+          "max": 11.0
+        },
+        "beta_acids_percent_range": {
+          "min": 3.5,
+          "max": 4.5
+        },
+        "total_oil_ml_per_100g_range": {
+          "min": 0.8,
+          "max": 2.3
+        },
+        "cohumulone_percent_of_alpha": {
+          "min": 17,
+          "max": 23
+        }
+      },
+      "agronomic": {
+        "yield_kg_per_ha_estimate": {
+          "min": 1700,
+          "max": 2000
+        },
+        "maturity": "Medium",
+        "disease_resistance": {
+          "wilt": "tolerant"
+        }
+      },
+      "physical": {
+        "cone_size": "medium-large",
+        "kernel_lupulin_intensity": "moderate-high"
+      },
+      "notes_and_substitutions": {
+        "sensory_notes": "Citrus and floral with resinous backbone; versatile dual-purpose hop",
+        "possible_substitutions": [
+          "Cascade",
+          "Centennial-like blends"
+        ]
+      },
+      "sources": [
+        {
+          "title": "John I. Haas Centennial mini-spec sheet (PDF)",
+          "ref": "citeturn0search1"
+        },
+        {
+          "title": "Hopsteiner Centennial product page",
+          "ref": "citeturn0search5"
+        },
+        {
+          "title": "Centennial datasheet (geterbrewed)",
+          "ref": "citeturn0search9"
+        },
+        {
+          "title": "Hopsteiner variety page (PIM)",
+          "ref": "citeturn0search21"
+        }
+      ]
+    },
+    {
+      "name": "Citra",
+      "designation": "Citra® (HBC 394)",
+      "origin": {
+        "country": "USA",
+        "breeding_notes": "Developed by the Hop Breeding Company (HBC); parentage includes Mittelfrüh, East Kent Goldings and Tettnang",
+        "released_year": 2007
+      },
+      "usage": {
+        "purpose": "Aroma / late addition & dry-hopping",
+        "typical_styles": [
+          "Hazy IPA",
+          "IPA",
+          "Session ales",
+          "Pale Ale"
+        ],
+        "flavour_profile": [
+          "tropical fruit",
+          "grapefruit",
+          "mango",
+          "peach"
+        ]
+      },
+      "chemical_specifications": {
+        "alpha_acids_percent_range": {
+          "min": 11.0,
+          "max": 14.0
+        },
+        "beta_acids_percent_range": {
+          "min": 3.5,
+          "max": 4.5
+        },
+        "cohumulone_percent_of_alpha": {
+          "min": 22,
+          "max": 24
+        },
+        "total_oil_ml_per_100g_range": {
+          "min": 1.5,
+          "max": 3.0
+        },
+        "oil_composition_percent_of_total_oil": {
+          "myrcene_percent_range": {
+            "min": 60,
+            "max": 70
+          },
+          "humulene_percent_range": {
+            "min": 7,
+            "max": 13
+          },
+          "caryophyllene_percent_range": {
+            "min": 6,
+            "max": 8
+          },
+          "linalool_percent_range": {
+            "min": 1,
+            "max": 2
+          }
+        }
+      },
+      "agronomic": {
+        "main_growing_country": "USA",
+        "maturity": "Medium-late"
+      },
+      "physical": {
+        "cone_size": "medium",
+        "kernel_lupulin_intensity": "high"
+      },
+      "notes_and_substitutions": {
+        "sensory_notes": "Strong tropical and citrus fruit character — ideal for late/dry hop uses",
+        "possible_substitutions": [
+          "Mosaic",
+          "Galaxy (similar tropical notes)"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Charles Faram Citra specification (PDF)",
+          "ref": "citeturn0search6"
+        },
+        {
+          "title": "John I. Haas Citra mini-spec sheet (PDF)",
+          "ref": "citeturn0search10"
+        },
+        {
+          "title": "Charles Faram hop oracle Citra page",
+          "ref": "citeturn0search14"
+        }
+      ]
+    },
+    {
+      "name": "Amarillo",
+      "designation": "Amarillo® (VGXP01)",
+      "origin": {
+        "country": "USA",
+        "breeding_notes": "Discovered at Virgil Gamache Farms; proprietary branded variety",
+        "released_year": "late 1990s (commercial adoption thereafter)"
+      },
+      "usage": {
+        "purpose": "Aroma / Dual-purpose",
+        "typical_styles": [
+          "American Pale Ale",
+          "IPA",
+          "Pale Ale",
+          "Dry-hopped beers"
+        ],
+        "flavour_profile": [
+          "orange",
+          "peach",
+          "pink grapefruit",
+          "floral"
+        ]
+      },
+      "chemical_specifications": {
+        "alpha_acids_percent_range": {
+          "min": 7.0,
+          "max": 11.0
+        },
+        "beta_acids_percent_range": {
+          "min": 5.5,
+          "max": 8.0
+        },
+        "cohumulone_percent_of_alpha": {
+          "min": 21,
+          "max": 24
+        },
+        "total_oil_ml_per_100g_range": {
+          "min": 1.0,
+          "max": 2.3
+        },
+        "oil_composition_percent_of_total_oil": {
+          "myrcene_percent_range": {
+            "min": 68,
+            "max": 70
+          },
+          "humulene_percent_range": {
+            "min": 9,
+            "max": 11
+          },
+          "farnesene_percent_range": {
+            "min": 2,
+            "max": 4
+          }
+        }
+      },
+      "agronomic": {
+        "main_growing_country": "USA",
+        "maturity": "Medium",
+        "yield_kg_per_ha_estimate": {
+          "min": 1500,
+          "max": 2100
+        }
+      },
+      "physical": {
+        "cone_size": "medium",
+        "kernel_lupulin_intensity": "high"
+      },
+      "notes_and_substitutions": {
+        "sensory_notes": "Fruit-forward hop with orange and stone-fruit character; widely used for aromatic impact",
+        "possible_substitutions": [
+          "Amarillo® is branded — similar profiles: Citra, Azacca"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Charles Faram Amarillo specification (PDF)",
+          "ref": "citeturn0search7"
+        },
+        {
+          "title": "Amarillo datasheet (Hops Australia / distributor)",
+          "ref": "citeturn0search3"
+        },
+        {
+          "title": "Amarillo Freshpak technical spec (Charles Faram 2024)",
+          "ref": "citeturn0search15"
+        },
+        {
+          "title": "John I. Haas Amarillo datasheet (PDF)",
+          "ref": "citeturn0search19"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "malt": "CHÂTEAU PILSEN 2RS",
+    "specification_id": 196,
+    "crop_year": 2024,
+    "parameters": {
+      "Moisture_%": {
+        "min": null,
+        "max": 4.5
+      },
+      "Extract_dry_basis_%": {
+        "min": 81.5,
+        "max": null
+      },
+      "Extract_difference_fine_coarse_%": {
+        "min": 1.0,
+        "max": 2.5
+      },
+      "Wort_color_EBC_Lovibond": {
+        "min": "4.0 (2.1)",
+        "max": null
+      },
+      "Postcoloration_EBC_Lovibond": {
+        "min": null,
+        "max": "7.0 (3.2)"
+      },
+      "Total_protein_%": {
+        "min": null,
+        "max": 11.5
+      },
+      "Soluble_protein_%": {
+        "min": 3.5,
+        "max": 4.8
+      },
+      "Kolbach_index_%": {
+        "min": 35.0,
+        "max": 48.0
+      },
+      "Viscosity_cp": {
+        "min": null,
+        "max": 1.6
+      },
+      "Beta_glucans_mg_per_l": {
+        "min": null,
+        "max": 220
+      },
+      "pH": {
+        "min": 5.6,
+        "max": 6.1
+      },
+      "Diastatic_power_WK": {
+        "min": 250,
+        "max": null
+      },
+      "Friability_%": {
+        "min": null,
+        "max": 80.0
+      },
+      "Glassiness_whole_grains_%": {
+        "min": null,
+        "max": 2.5
+      },
+      "PDMS": {
+        "min": null,
+        "max": 5.0
+      },
+      "Filtration": "Normal",
+      "Saccharification_minutes": {
+        "min": null,
+        "max": 15
+      },
+      "Clarity_of_wort": "Clear",
+      "Calibration_above_2_5_mm_%": {
+        "min": 90.0,
+        "max": null
+      },
+      "Calibration_rejected_%": {
+        "min": null,
+        "max": 2.0
+      }
+    },
+    "features": "The lightest colored Belgian malt. Produced from the finest 2-row spring malting barley varieties. Kilned at up to 80 - 85°C.",
+    "characteristics": "Well-modified; suited for single-step infusion or decoction mashing; strong, sweet malt flavor; sufficient enzymatic power to be used as base malt.",
+    "usage": "All beer types. Can be used up to 100% for pale beers (Pilsner, Lager) or as part of the mix for other beers.",
+    "storage_shelf_life": "Store in a clean, cool (<22°C) and dry (<35% RH) area. Whole kernel: use within 24 months; milled products: within 3 months.",
+    "packaging": "Bulk; Bulk in Liner Bag in Container; Bags (25kg, 50kg); Big Bags (400 - 1 250kg).",
+    "source_url": "https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=196&Language=English&FileType=PDF"
+  },
+  {
+    "malt": "CHÂTEAU CARA CLAIR®",
+    "specification_id": 232,
+    "crop_year": 2024,
+    "parameters": {
+      "Moisture_%": {
+        "min": null,
+        "max": 8.5
+      },
+      "Extract_dry_basis_%": {
+        "min": 78.0,
+        "max": null
+      },
+      "Wort_color_EBC_Lovibond": {
+        "min": "9 (3.94)",
+        "max": null
+      },
+      "Total_protein_%": {
+        "min": null,
+        "max": 11.5
+      },
+      "pH": {
+        "min": null,
+        "max": 6.0
+      }
+    },
+    "features": "The palest Belgian Caramel malt produced according to a special malting process.",
+    "characteristics": "Intensifies body and smoothness, promotes head formation and retention; also called Dextrin malt.",
+    "usage": "Pilsner Lager, alcohol-reduced beer, light beer, Bock beer. Up to 30% of the mix.",
+    "storage_shelf_life": "Store in a clean, cool (<22°C), dry (<35% RH) and pest free environment. Whole kernel: use within 24 months; milled products: within 3 months.",
+    "packaging": "Bulk; Bulk in Liner Bag in Container; Bags (25kg, 50kg); Big Bags (400 - 1,400kg).",
+    "source_url": "https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=232&Language=English&FileType=PDF"
+  },
+  {
+    "malt": "CHÂTEAU CHOCOLAT",
+    "specification_id": 184,
+    "crop_year": 2024,
+    "parameters": {
+      "Moisture_%": {
+        "min": null,
+        "max": 4.0
+      },
+      "Extract_dry_basis_%": {
+        "min": 70.0,
+        "max": null
+      },
+      "Wort_color_EBC_Lovibond": {
+        "min": "800 (300.6)",
+        "max": "1000 (375.6)"
+      }
+    },
+    "features": "Belgian chocolate malt. Torrefied at 220°C and then quickly cooled when the desired colour is reached.",
+    "characteristics": "Highly roasted malt with deep brown colour; used to adjust colour and imparts nutty, toasted flavour; lighter than Black Malt.",
+    "usage": "Brown, strong, darker and black beers, such as porters, stouts and brown ales. Up to 7% of the mix.",
+    "storage_shelf_life": "Store in a clean, cool (<22°C) and dry (<35% RH) area. Whole kernel: use within 24 months; milled products: within 3 months.",
+    "packaging": "Bulk; Bulk in Liner Bag in Container; Bags (25kg, 50kg); Big Bags (400 - 1,400kg).",
+    "source_url": "https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=184&Language=English&FileType=PDF"
+  },
+  {
+    "malt": "CHÂTEAU MELANO",
+    "specification_id": 192,
+    "crop_year": 2024,
+    "parameters": {
+      "Moisture_%": {
+        "min": null,
+        "max": 4.5
+      },
+      "Extract_dry_basis_%": {
+        "min": 78.0,
+        "max": null
+      },
+      "Wort_color_EBC_Lovibond": {
+        "min": "75.0 (28.7)",
+        "max": "85.0 (32.4)"
+      },
+      "pH": {
+        "min": null,
+        "max": 6.0
+      }
+    },
+    "features": "Belgian Melanoidin (Melano) malt. Special germination process. Kilned at up to 130°C.",
+    "characteristics": "Slow drying while raising temperature allows melanoidins to form; contributes rich malty flavour and colour.",
+    "usage": "Used to enhance malt flavour and colour in many beer styles.",
+    "storage_shelf_life": "Store in a clean, cool (<22°C) and dry (<35% RH) area. Whole kernel: use within 24 months; milled products: within 3 months.",
+    "packaging": "Bulk; Bulk in Liner Bag in Container; Bags (25kg, 50kg); Big Bags (400 - 1,400kg).",
+    "source_url": "https://www.castlemalting.com/CastleMaltingMaltSpecification.asp?Command=SpecificationShow&SpecificationID=192&Language=English&FileType=PDF"
+  }
+]

@@ -1,0 +1,170 @@
+{
+    "generated_at": "2025-11-18T17:35:00+02:00",
+    "spices": [
+        {
+            "name": "Coriander Seed",
+            "scientific_name": "Coriandrum sativum",
+            "form": [
+                "whole",
+                "crushed"
+            ],
+            "usage_in_beer": {
+                "common_styles": [
+                    "Witbier",
+                    "Belgian Ales",
+                    "Saisons"
+                ],
+                "flavor_profile": [
+                    "citrus",
+                    "lemon",
+                    "floral",
+                    "slightly spicy"
+                ],
+                "recommended_amount_g_per_l": {
+                    "light": 0.5,
+                    "medium": 1.0,
+                    "strong": 1.5
+                },
+                "addition_stage": [
+                    "late boil (5–10 min)",
+                    "whirlpool",
+                    "dry spice (rare)"
+                ]
+            },
+            "preparation": {
+                "tips": [
+                    "Lightly crush seeds before adding",
+                    "Use fresh Indian/Moroccan coriander for citrus flavor (not European parsley-type)"
+                ]
+            },
+            "storage": {
+                "shelf_life_months": 24,
+                "conditions": "Cool, dry place in sealed container"
+            }
+        },
+        {
+            "name": "Bitter Orange Peel",
+            "alternatives": [
+                "Curaçao Orange Peel",
+                "Bitter Orange Zest"
+            ],
+            "scientific_name": "Citrus aurantium",
+            "form": [
+                "dried peel"
+            ],
+            "usage_in_beer": {
+                "common_styles": [
+                    "Belgian Witbier",
+                    "Holiday Ales"
+                ],
+                "flavor_profile": [
+                    "bitter citrus",
+                    "earthy",
+                    "zesty"
+                ],
+                "recommended_amount_g_per_l": {
+                    "light": 0.5,
+                    "standard": 1.0,
+                    "intense": 2.0
+                },
+                "addition_stage": [
+                    "late boil (5–10 min)",
+                    "whirlpool"
+                ]
+            },
+            "preparation": {
+                "tips": [
+                    "Do not confuse with sweet orange peel, which is much milder",
+                    "Can be used with coriander for classic witbier profile"
+                ]
+            },
+            "storage": {
+                "shelf_life_months": 18,
+                "conditions": "Airtight, away from sunlight"
+            }
+        },
+        {
+            "name": "Sweet Orange Peel",
+            "scientific_name": "Citrus sinensis",
+            "form": [
+                "dried peel"
+            ],
+            "usage_in_beer": {
+                "common_styles": [
+                    "Belgian Ales",
+                    "Witbier",
+                    "Specialty Ales"
+                ],
+                "flavor_profile": [
+                    "soft citrus",
+                    "sweet orange",
+                    "candy-like"
+                ],
+                "recommended_amount_g_per_l": {
+                    "light": 0.5,
+                    "standard": 1.0,
+                    "strong": 1.5
+                },
+                "addition_stage": [
+                    "late boil",
+                    "whirlpool",
+                    "secondary (rare)"
+                ]
+            },
+            "preparation": {
+                "tips": [
+                    "Less bitter than bitter orange peel",
+                    "Pairs well with coriander and chamomile"
+                ]
+            },
+            "storage": {
+                "shelf_life_months": 18,
+                "conditions": "Cool, dry, sealed container"
+            }
+        },
+        {
+            "name": "Cinnamon",
+            "types": [
+                "Ceylon cinnamon",
+                "Cassia cinnamon"
+            ],
+            "form": [
+                "sticks",
+                "ground"
+            ],
+            "usage_in_beer": {
+                "common_styles": [
+                    "Winter Ale",
+                    "Pumpkin Ale",
+                    "Porters",
+                    "Stouts"
+                ],
+                "flavor_profile": [
+                    "warm spice",
+                    "sweet",
+                    "woody"
+                ],
+                "recommended_amount_g_per_l": {
+                    "light": 0.1,
+                    "standard": 0.2,
+                    "strong": 0.5
+                },
+                "addition_stage": [
+                    "late boil (last 10 min)",
+                    "steep in whirlpool",
+                    "secondary / tincture"
+                ]
+            },
+            "preparation": {
+                "tips": [
+                    "Ceylon = softer flavor; Cassia = stronger and hotter",
+                    "For precise control, make a vodka tincture and dose to taste"
+                ]
+            },
+            "storage": {
+                "shelf_life_months": 36,
+                "conditions": "Dry, sealed container away from heat"
+            }
+        }
+    ]
+}
