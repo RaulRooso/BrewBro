@@ -29,3 +29,27 @@ where:	ƒ(G) = 1.65 x 0.000125^(Gb - 1)
 
         Design great beer p.151
         IBU = P grams x U% x A% x 1,000 (V liters x C density)
+
+
+DB Category structure
+Category 1 — Independent tables
+
+malts
+hops
+yeasts
+other_ingredients
+mash_steps
+water_profiles
+
+Category 2 — Parent entities
+
+recipes
+mash_profiles
+
+Category 3 — Junction / relationship tables
+
+recipe_malts
+recipe_hops
+recipe_yeasts
+recipe_other_ingredients
+recipe_mash_steps

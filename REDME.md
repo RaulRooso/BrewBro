@@ -43,6 +43,12 @@ npm install
 
 Running the App
 
+Fill the seed JSON files with data
+Initialise the database by runnung: node src/db/init.js
+Seed the database by running: node src/db/seeds.js
+
+
+Todo:
 Start in development mode (auto-reload with Nodemon):
 npm run dev
 
