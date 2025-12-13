@@ -1,0 +1,91 @@
+# BrewBro – Project Post-Mortem
+
+## Project Overview
+
+**BrewBro** is a modular homebrewing calculator and monitoring platform concept.  
+The project was developed as a **collaborative school project** under the supervision of **Raul Rooso**.
+
+The original vision was to create a full-featured brewing assistant, but within the scope of this project the focus shifted toward **UI design and structural groundwork** rather than a complete working application.
+
+---
+
+## Original Vision & Goals
+
+The initial plan for BrewBro included:
+
+- A full recipe calculation engine (OG, FG, ABV, IBU, EBC, etc.)
+- Ingredient databases (malts, hops, yeasts, additives)
+- Persistent storage via SQLite
+- API-driven architecture with Express.js
+- Future IoT and automation support
+
+Due to time and scope constraints, **only parts of this vision were implemented**.
+
+---
+
+## Planned Tech Stack (Conceptual)
+
+| Component | Technology |
+|---------|-----------|
+| Language | JavaScript |
+| Backend | Express.js (planned) |
+| Database | SQLite (planned) |
+| Frontend | Vanilla JavaScript (UI only) |
+
+> ⚠️ Note: Backend, database, and calculation logic were **not fully implemented** during this project phase.
+
+---
+
+## What Was Actually Implemented
+
+### UI Prototype (Vanilla JS, HTML, CSS)
+
+The implemented result is a **static, interactive UI prototype** that visually represents how BrewBro would function, without real data processing or persistence.
+
+Implemented elements include:
+
+- Full application layout (left panel + main workspace)
+- Recipe structure reflecting real brewing workflows
+- Dynamic UI interactions (add/remove rows)
+- Input fields and dropdowns for ingredients
+- Navigation highlighting and layout behavior
+
+The UI **does not**:
+- Store data
+- Perform brewing calculations
+- Communicate with a backend
+- Persist recipes or ingredients
+
+---
+
+## Challenges & Limitations
+
+- No backend integration
+- No real ingredient database
+- No calculation engine
+- UI-only logic may give the impression of functionality that is not yet implemented
+- Project scope exceeded available development time
+
+---
+
+## Key Learnings
+
+- UI-first development helps clarify system requirements
+- Separating UI from logic early prevents technical debt
+- Complex domain software benefits from strong visual structure
+- Vanilla JavaScript strengthened understanding of DOM manipulation
+- Clear scope definition is critical in collaborative projects
+
+---
+
+## Future Work (Planned but Not Implemented)
+
+If development continues, the next steps would be:
+
+1. Connect UI inputs to real data models
+2. Implement brewing calculation logic
+3. Add persistent storage (SQLite or API)
+4. Introduce user profiles and saved recipes
+5. Integrate backend services and API calls
+
+---
