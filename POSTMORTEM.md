@@ -89,3 +89,54 @@ If development continues, the next steps would be:
 5. Integrate backend services and API calls
 
 ---
+## Testing
+
+### Testing Overview
+
+Testing in BrewBro focused on validating the behavior of the **UI prototype**.  
+Because backend functionality, data persistence, and calculation logic were not implemented during this project phase, testing was limited to **frontend DOM interactions**.
+
+The goal of testing was to ensure that user-facing UI elements behave consistently and as intended.
+
+---
+
+### Testing Tools
+
+The following tools were used for testing:
+
+- **Jest** – JavaScript testing framework
+- **JSDOM** – Virtual DOM environment for browser-like testing in Node.js
+
+This setup allowed testing interactive UI behavior without the need for a real browser.
+
+---
+
+### What Was Tested
+
+The implemented tests covered the following UI behaviors:
+
+- “Add” buttons correctly insert new rows into recipe tables
+- Dynamically added rows contain the required delete buttons
+- Multiple recipe sections follow consistent interaction patterns
+
+---
+
+### Testing Results & Limitations
+
+All implemented UI tests passed successfully, confirming correct behavior of dynamic elements.
+
+Testing did **not** cover:
+- Brewing calculation logic
+- Backend services or APIs
+- Database or persistent storage
+
+These areas were outside the scope of the current project phase.
+
+---
+
+### Testing Learnings
+
+- Automated testing is valuable even for UI-only prototypes
+- Testing real HTML with JSDOM increases confidence in user-facing behavior
+- Early testing provides a solid foundation for future feature development
+
