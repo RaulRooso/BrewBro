@@ -1,3 +1,47 @@
+// ===============================
+// SRM GUI ABI
+// (kasutab src/gui/srmColor.js funktsioone)
+// ===============================
+
+function getFermentablesForSRM() {
+    const rows = document.querySelectorAll("#fermentable-body tr");
+    const fermentables = [];
+
+    rows.forEach(row => {
+        const inputs = row.querySelectorAll("input");
+
+        // eeldus: 1. input = amount (kg), 2. input = lovibond
+        const weightKg = parseFloat(inputs[0]?.value);
+        const lovibond = parseFloat(inputs[1]?.value);
+
+        if (!isNaN(weightKg) && !isNaN(lovibond)) {
+            fermentables.push({
+                weightLb: weightKg * 2.20462, // kg → lb
+                lovibond: lovibond
+            });
+        }
+    });
+
+    return fermentables;
+}
+
+function updateSRM() {
+    const volumeGal = 5; // lihtsuse mõttes hardcoded
+    const grainBill = getFermentablesForSRM();
+
+    if (grainBill.length === 0) return;
+
+    const srm = calculateSRM(grainBill, volumeGal);
+    const color = srmToHex(srm);
+
+    const srmValueEl = document.getElementById("calc-srm");
+    const srmColorEl = document.getElementById("srm-color");
+
+    if (srmValueEl) srmValueEl.textContent = srm.toFixed(1);
+    if (srmColorEl) srmColorEl.style.backgroundColor = color;
+}
+
+
 // Generic function to add row
 function addRow(tableBodyId, cellsHtml) {
     const body = document.getElementById(tableBodyId);

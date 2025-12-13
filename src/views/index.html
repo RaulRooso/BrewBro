@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BrewCalc Vanilla JS</title>
 <script src="https://cdn.tailwindcss.com"></script>
+<script src="src/gui/srmColor.js"></script>
+<script src="src/index.js" defer></script>
 <link rel="stylesheet" href="src/styles.css">
 
 </head>
@@ -21,6 +23,18 @@
         <div class="flex justify-between"><span>FG</span><span id="calc-fg">1.xxx</span></div>
         <div class="flex justify-between"><span>IBU</span><span id="calc-ibu">xx</span></div>
         <div class="flex justify-between"><span>EBC</span><span id="calc-ebc">xx</span></div>
+
+        <div class="flex justify-between items-center">
+            <span>SRM</span>
+            <span id="calc-srm">xx</span>
+          </div>
+
+          <div
+            id="srm-color"
+            class="mt-1 w-full h-4 border border-black rounded"
+            title="Beer color (SRM)">
+          </div>
+
         <div class="flex justify-between"><span>pH</span><span id="calc-ph">xx</span></div>
       </div>
     </div>
