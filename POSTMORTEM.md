@@ -31,6 +31,7 @@ Due to time and scope constraints, **only parts of this vision were implemented*
 | Backend | Express.js (planned) |
 | Database | SQLite (planned) |
 | Frontend | Vanilla JavaScript (UI only) |
+| Calculation Logic | Modular JS files; unit tests via Node.js scripts |
 
 > ⚠️ Note: Backend, database, and calculation logic were **not fully implemented** during this project phase.
 
@@ -56,13 +57,46 @@ The UI **does not**:
 - Communicate with a backend
 - Persist recipes or ingredients
 
+### Modular Calculation Engine (Standalone Logic)
+
+In addition to the UI prototype, a **separate modular brewing calculation engine** was implemented as an independent logic layer.
+
+The calculation logic was designed to operate **without any UI dependency**, using plain JavaScript modules executed and tested in a Node.js environment. This allowed the brewing formulas to be developed, validated, and debugged independently from the frontend.
+
+Implemented calculation modules include:
+
+- Gravity calculations (OG, FG)
+- Alcohol by volume (ABV – simple and accurate formulas)
+- Hop bitterness (IBU using Tinseth formula)
+- Color calculations (MCU, SRM, EBC)
+- Yeast attenuation effects
+
+The calculator follows a **clear separation of concerns**:
+- UI handles user input and presentation
+- Calculation logic processes validated data
+- Each calculation area is isolated in its own module
+
+This structure makes the system:
+- Testable
+- Maintainable
+- Easily integrable into a future backend or API
+
+#### Technical Insights
+
+- Separating calculation logic into standalone modules simplifies testing and debugging
+- Using a consistent unit system (SI units) is critical for reliable scientific calculations
+- Missing or incomplete input data must be handled with safe default values to avoid invalid results
+- Incremental testing with real sample data helps reveal hidden assumptions in formulas
+- Brewing calculations require domain knowledge, not just programming correctness
+- Console-based testing is an effective way to validate logic before UI integration
+
 ---
 
 ## Challenges & Limitations
 
 - No backend integration
 - No real ingredient database
-- No calculation engine
+- Calculation engine exists but is not yet connected to the UI
 - UI-only logic may give the impression of functionality that is not yet implemented
 - Project scope exceeded available development time
 
@@ -83,10 +117,11 @@ The UI **does not**:
 If development continues, the next steps would be:
 
 1. Connect UI inputs to real data models
-2. Implement brewing calculation logic
+2. Connect brewing calculation logic - currently, the brewing calculation logic exists as a standalone module, but is not yet wired to the UI.
 3. Add persistent storage (SQLite or API)
 4. Introduce user profiles and saved recipes
 5. Integrate backend services and API calls
+6. Improve calculation accuracy and domain depth (additional brewing formulas, validate calculations against real-world brewing software, expand ingredient metadata).
 
 ---
 ## Testing
@@ -139,4 +174,3 @@ These areas were outside the scope of the current project phase.
 - Automated testing is valuable even for UI-only prototypes
 - Testing real HTML with JSDOM increases confidence in user-facing behavior
 - Early testing provides a solid foundation for future feature development
-
